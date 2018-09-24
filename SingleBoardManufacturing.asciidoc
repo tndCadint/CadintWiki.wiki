@@ -9,4 +9,5 @@
 
 * Launch Cadint and open the PCB Design. +
      The following is a screenshot of the PCB being used for this example. +
+
 image::images/P2-Single-PCB-Design.gif[Single PCB Board]
