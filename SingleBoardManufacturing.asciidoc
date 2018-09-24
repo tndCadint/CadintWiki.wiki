@@ -25,4 +25,16 @@ image::images/P2-Single-PCB-Design.gif[Single PCB Board]
 image::images/P2-PCB-WithFiducials.gif[PCB with Fiducials]
 
 * Move everything so that the "Board Origin" is at the location of the "Primary Fiducial" +
+     This has to be done in two steps as the "BOARD.TSC-VMU-148x88" +
+     needs to be edited to move it.
+* Move the "PCB Design"
+     Use keyboard shortcut "V" to select "Visible Layers"
+     Ensure All Layers are Visible by doing "Set On"->"All" and the "OK"
+     Using keyboard shortcut "M" group select Everything +
+     Use mouse "Middle Scroll Button" to display the "Define Move Options" GUI +
+     Select "From Actual Position" and Set X=62 Y=40 +
+     Select "execute" button to complete move +
+     The following is a screenshot of the "Move"
+
+image::images/P2-PCB-OriginMoved.gif[PCB Design Move]
 
