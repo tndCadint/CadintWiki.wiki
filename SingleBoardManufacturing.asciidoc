@@ -1,1 +1,8 @@
 # Manufacturing a Single Board
+
+* Manufacturing a Single Board includes the will included the following: +
+* Some experience in the use of Cadint is assumed to enable the carrying out of the following. +
+* 1  Add Primary and Secondary Fiducials. +
+     Launch Cadint and ope the PCB Design. +
+     The following is a screenshot of the PCB being used for this example. +
+image::images/
