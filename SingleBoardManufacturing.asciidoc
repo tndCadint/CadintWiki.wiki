@@ -36,5 +36,5 @@ image::images/P2-PCB-WithFiducials.gif[PCB with Fiducials]
      Select "execute" button to complete move +
      The following is a screenshot of the "Move"
 
-image::images/P2-PCB-OriginMoved.gif[PCB Design Move]
+image::images/P2-PCB-DesignMoved.gif[PCB Design Move]
 
