@@ -1,10 +1,13 @@
 # Manufacturing a Single Board
 
 * Manufacturing a Single Board includes the will included the following: +
-* Some experience in the use of Cadint is assumed to enable the carrying out of the following. +
+* Some experience in the use of Cadint is assumed +
+        to enable the carrying out of the following. +
 * The following steps are needed : +
-      1  Add Primary and Secondary Fiducials placing Primary at LowerLeft and the Secondary at UpperRight corner. +
-      2  Move the "Board Outline" Origin from it's current position (centre of board) to be that of Primary Fiducial. +
+      1     Add Primary and Secondary Fiducials placing Primary at LowerLeft +
+            and the Secondary at UpperRight corner. +
+      2  Move the "Board Outline" Origin from it's current position (centre of board) +
+            to be that of Primary Fiducial. +
       3  Move the Board PCB Components to centred in the "Board Outline" + 
 
 * Launch Cadint and open the PCB Design. +
