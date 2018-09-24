@@ -8,7 +8,6 @@
       Add Secondary Fiducial at UpperRight corner. +
       Move the "Board Outline" Origin from it's current position (centre of board) +
       to be that of Primary Fiducial. +
-      
       Move the Board PCB Components to centred in the "Board Outline" + 
 
 * Launch Cadint and open the PCB Design. +
