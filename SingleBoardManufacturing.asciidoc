@@ -24,3 +24,5 @@ image::images/P2-Single-PCB-Design.gif[Single PCB Board]
 
 image::images/P2-PCB-WithFiducials.gif[PCB with Fiducials]
 
+* Move everything so that the "Board Origin" is at the location of the "Primary Fiducial" +
+
