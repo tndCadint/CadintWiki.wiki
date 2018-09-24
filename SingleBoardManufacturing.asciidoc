@@ -14,3 +14,8 @@
      The following is a screenshot of the PCB being used for this example. +
 
 image::images/P2-Single-PCB-Design.gif[Single PCB Board]
+
+* Add the PRimary Fiducial. +
+     From "Cadint Menubar" select "Add"->"PCB Component by Symbol" +
+     Navigate to "PCB Symbols"->Fiducial +
+     Select "FIDUCIAL.FIDUCIAL1"->"Open/Load" and place at X=-62 Y=-40 +
