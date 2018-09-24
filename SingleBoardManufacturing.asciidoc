@@ -4,9 +4,8 @@
 * Some experience in the use of Cadint is assumed +
         to enable the carrying out of the following. +
 * The following steps are needed : +
-      Add Primary and Secondary Fiducials placing Primary at LowerLeft +
-      and the Secondary at UpperRight corner. +
-
+      Add Primary Fiducial at LowerLeft corner. This is also new Origin +
+      Add Secondary Fiducial at UpperRight corner. +
       Move the "Board Outline" Origin from it's current position (centre of board) +
       to be that of Primary Fiducial. +
       
