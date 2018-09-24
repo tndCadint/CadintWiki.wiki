@@ -22,5 +22,5 @@ image::images/P2-Single-PCB-Design.gif[Single PCB Board]
      Select "FIDUCIAL.FIDUCIAL2"->"Open/Load" and place at X=62 Y=40 +
      The following is a screenshot of the PCB with Fiducials. +
 
-image::![p2-pcb-withfiducials](https://user-images.githubusercontent.com/3682585/45936195-285fe280-bff7-11e8-8f20-8e398f51c5d6.gif)
+![p2-pcb-withfiducials](https://user-images.githubusercontent.com/3682585/45936195-285fe280-bff7-11e8-8f20-8e398f51c5d6.gif)
 
